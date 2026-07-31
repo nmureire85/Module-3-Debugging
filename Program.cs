@@ -4,6 +4,9 @@ class Program
 {
     static void Main(string[] args)
     {
+        
+        
+        const int MAX_NUMBER_OF_ATTEMPTS = 10;
 
         List<string> words = new List<string>();
         words.Add("topboy");
@@ -21,7 +24,6 @@ class Program
 
         List<char> usedLetters = new List<char>();
 
-        const int MAX_NUMBER_OF_ATTEMPTS = 10;
         int guessesLeft = MAX_NUMBER_OF_ATTEMPTS;
 
         while (guessesLeft > 0)
